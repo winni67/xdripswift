@@ -1,4 +1,5 @@
 import Foundation
+import SwiftUI
 import os
 
 fileprivate enum Setting:Int, CaseIterable {
@@ -57,6 +58,8 @@ fileprivate enum Setting:Int, CaseIterable {
 
 enum SettingsViewDevelopmentSettingsRowGroup {
     case advanced
+    case issueReporting
+    case advancedOptions
     case osAidLoopShare
     case osAidLoopShareWarning
 }
@@ -99,15 +102,15 @@ class SettingsViewDevelopmentSettingsViewModel: NSObject, SettingsViewModelProto
             nativeSettingsRow(id: "developer.showDeveloperSettings", index: Setting.showDeveloperSettings.rawValue, sectionID: sectionID),
             SettingsRow(
                 id: "developer.issueReport",
-                title: Texts_SettingsView.issueReportTitle,
+                title: Texts_SettingsView.shareIssueReport,
                 accessory: .disclosure,
                 isVisible: developerRowsVisible,
                 action: .settingsScreen {
                     SettingsScreen(
                         title: Texts_SettingsView.issueReportTitle,
                         onlineHelpTopic: .issueReporting,
-                        providers: {
-                            [SettingsViewTraceSettingsViewModel(rowGroup: .developerReport)]
+                        makeSections: { presenter in
+                            SettingsViewTraceSettingsViewModel.issueReportSections(presenter: presenter)
                         }
                     )
                 }
@@ -122,7 +125,11 @@ class SettingsViewDevelopmentSettingsViewModel: NSObject, SettingsViewModelProto
             nativeSettingsRow(id: "developer.OSLogEnabled", index: Setting.OSLogEnabled.rawValue, sectionID: sectionID, isVisible: developerRowsVisible),
             nativeSettingsRow(id: "developer.libreLinkUpVersion", index: Setting.libreLinkUpVersion.rawValue, sectionID: sectionID, isVisible: developerRowsVisible),
             nativeSettingsRow(id: "developer.careLinkVersion", index: Setting.careLinkVersion.rawValue, sectionID: sectionID, isVisible: developerRowsVisible),
-            nativeSettingsRow(id: "developer.CAGEMaxHours", index: Setting.CAGEMaxHours.rawValue, sectionID: sectionID, isVisible: developerRowsVisible)
+            nativeSettingsRow(id: "developer.CAGEMaxHours", index: Setting.CAGEMaxHours.rawValue, sectionID: sectionID, isVisible: developerRowsVisible),
+            SettingsRow(id: "advanced.libre3Credentials", title: TextsLibre3.localized("Libre 3 Credentials"),
+                control: .custom(content: {
+                    AnyView(NavigationLink(TextsLibre3.localized("Libre 3 Credentials")) { Libre3CredentialsView() })
+                }), isVisible: developerRowsVisible)
         ]
 
         let osAidLoopShareRows = [
@@ -136,7 +143,16 @@ class SettingsViewDevelopmentSettingsViewModel: NSObject, SettingsViewModelProto
 
         switch rowGroup {
         case .advanced:
-            return advancedRows
+            return Array(advancedRows.prefix(1))
+        case .issueReporting:
+            let debugRow = SettingsRow(id: "trace.debugLevel", title: Texts_SettingsView.debugLevel,
+                                       control: .toggle(
+                                           isOn: { UserDefaults.standard.addDebugLevelLogsInTraceFileAndNSLog },
+                                           setIsOn: { UserDefaults.standard.addDebugLevelLogsInTraceFileAndNSLog = $0 }
+                                       ), isVisible: developerRowsVisible)
+            return [debugRow, advancedRows[1]]
+        case .advancedOptions:
+            return Array(advancedRows.dropFirst(2))
         case .osAidLoopShare:
             return osAidLoopShareRows
         case .osAidLoopShareWarning:
@@ -156,11 +172,7 @@ class SettingsViewDevelopmentSettingsViewModel: NSObject, SettingsViewModelProto
     }
 
     func sectionTitle() -> String? {
-        if rowGroup == .osAidLoopShare || rowGroup == .osAidLoopShareWarning {
-            return nil
-        }
-
-        return Texts_SettingsView.developerSettings
+        rowGroup == .advanced ? Texts_SettingsView.developerSettings : nil
     }
 
     func sectionFooter() -> String? {

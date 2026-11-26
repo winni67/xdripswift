@@ -41,9 +41,7 @@
 "settingsviews_alert_types_section_footer" = "Hälytystyypit määrittävät, miten hälytykset toimivat, mukaan lukien ääni, värinä, torkku ja mykistyksen ohitus.";
 "settingsviews_alerts_section_footer" = "Hälytykset määrittävät, milloin sovelluksen tulee ilmoittaa glukoositasoista, puuttuvista lukemista ja muista tilanteista.";
 "settingsviews_sectiontitlehealthkit" = "Apple Health";
-"settingsviews_healthkit" = "Kirjoita Apple Healthiin";
 "settingsviews_sectiontitledexcomshareupload" = "Dexcom Share";
-"settingsviews_uploadReadingstoDexcomShare" = "Lähetä";
 "settingsviews_dexcomShareUploadSerialNumber" = "Vastaanottimen sarjanumero";
 "settingsviews_useUSDexcomShareurl" = "US-palvelimet";
 "settingsviews_dexcomShareAccountName" = "Käyttäjätunnus";
@@ -52,7 +50,6 @@
 "settingsviews_givedexcomShareUploadSerialNumber" = "Anna Dexcom vastaanottimen sarjanumero";
 "settingsviews_sectiontitlenightscout" = "Nightscout";
 "settingsviews_nightscoutUploadOptionsSectionTitle" = "Lähetysasetukset";
-"settingsviews_nightscoutEnabled" = "Ota Nightscout käyttöön";
 "settingsviews_nightscoutUrl" = "URL";
 /* Enable the configured time schedule for uploads or spoken glucose readings. Does not enable the underlying feature; its master switch remains separate. */
 "settingsviews_enableSchedule" = "Ota aikataulu käyttöön";
@@ -87,9 +84,8 @@
 "infoCalendarAccessDeniedByUser" = "Olet aiemmin kieltänyt pääsyn kalenteriin.\n\nOttaaksesi sen käyttöön, siirry laitteen asetuksiin, tietosuojaan, kalentereihin ja ota käyttöön.";
 "infoCalendarAccessRestricted" = "Et voi antaa %@:lle valtuutusta käyttää kalenteriasi. Tämä johtuu mahdollisesti aktiivisista rajoituksista, kuten vanhempien valvonnasta";
 "sectionTitleTrace" = "Ongelmien raportointi";
-"sendTraceFile" = "Lähetä ongelmaraportti";
+"sendTraceFile" = "Lähetä sähköpostilla";
 "settingsviews_issueReportTitle" = "Ongelmaraportti";
-"describeProblem" = "Selitä mahdollisimman yksityiskohtaisesti, miksi sinun on lähetettävä jäljitystiedosto. Jos olet jo ilmoittanut ongelmastasi Facebook-tukiryhmässä '%@', mainitse facebook-nimesi sähköpostissa";
 "emailNotConfigured" = "Sinun on määritettävä sähköpostitili iOS-laitteellasi.";
 "emailbodyText" = "Ongelman kuvaus: ";
 "failedToSendEmail" = "Sähköpostin lähetys epäonnistui";
@@ -97,7 +93,7 @@
 "volumeTestiOSSoundExplanation" = "Hälytysääni toistetaan nyt samalla äänenvoimakkuudella, jota käytetään hälytystyyppiin, jossa 'Ohita mykistys' = Pois\n\n(Käytetään myös 'puuttuva lukuma' hälytysten yhteydessä, jotka käyttävät iOS-äänenvoimakkuutta)\n\nPysäytä ääni painamalla yhtä äänenvoimakkuuspainikkeista, muuta sitten äänenvoimakkuus haluamallesi äänenvoimakkuuspainikkeella ja testaa uudelleen.";
 "volumeTestSoundPlayer" = "Kun hiljainen tila on käytössä";
 "volumeTestiOSSound" = "Kun hiljainen tila on pois käytöstä";
-"debugLevel" = "Sisällytä debug taso";
+"debugLevel" = "Käytä virheenkorjaustasoa";
 "warningChangeFromMasterToFollower" = "Vaihtaminen masterista seuraajaan pysäyttää nykyisen anturin. Haluatko jatkaa?";
 "nightscoutPort" = "Portti";
 "settingsviews_showcoloredobjectives" = "Värilliset viivat";
@@ -585,3 +581,48 @@
 "homeScreen.basalTop" = "Ylhäällä";
 "homeScreen.basalBottom" = "Alhaalla";
 "settingsviews_homeScreenChartDisplaySectionTitle" = "Glukoosikaavio";
+
+"therapy.none" = "Ei";
+
+/* Treatment label thresholds. Only the bolus threshold also affects list classification. None disables label hiding. */
+"therapy.treatmentThresholds" = "Hoidon rajat";
+"therapy.smallBolusThreshold" = "Pieni bolus";
+"therapy.smallCarbThreshold" = "Vähän HH";
+"therapy.treatmentThresholdsExplanation" = "Rajat alittavat bolus- ja hiilihydraattiarvot piilotetaan kaaviosta. Bolusraja määrittää myös pienet bolukset hoitoluettelossa. «Ei» näyttää kaikki arvot.";
+
+"settingsviews_useIFCCA1C" = "HbA1c in mmols/mol";
+
+"settingsviews_statisticsEstimate" = "Glukoosiarvio";
+
+/* Treatment marker sizing only. Standard keeps the existing ranges; Small Doses uses larger minimum markers. */
+"therapy.treatmentScale" = "Hoidon asteikko";
+"therapy.scaleStandard" = "Vakio";
+"therapy.scaleSmallDoses" = "Pienet ann.";
+"therapy.treatmentScaleExplanation" = "Pienet annokset näkyvät selvemmin. Bolusmerkit skaalautuvat välillä 0.1–2.0U, HH-merkit välillä 1–50g. Suuremmat määrät käyttävät suurinta merkkiä.";
+
+/* Live Activity styles */
+"settingsviews_liveActivityTypeMinimal" = "Minimaalinen";
+"settingsviews_liveActivityTypeNormal" = "Normaali";
+"settingsviews_liveActivityTypeLarge" = "Suuri";
+
+/* Dexcom Share upload enable section heading */
+"settingsviews_dexcomShareUploadSectionTitle" = "Lähetys Dexcom Shareen";
+
+/* Speak Glucose wording and preview. */
+"speak.introduction" = "Lue johdanto";
+"speak.preview" = "Kokeile glukoosipuhetta";
+
+/* Issue Report */
+"settingsviews_includeWatchLogs" = "Sisällytä Watch-lokit";
+"settingsviews_reportWatchFooter" = "Hae Direct to Watch -lokit yhdistetystä Watchista.";
+"settingsviews_reportSendFooter" = "Valmistele sähköposti xDrip4iOS-kehittäjille.";
+"settingsviews_requestingWatchLogs" = "Pyydetään...";
+"settingsviews_watchLogsNotReceived" = "Watch-lokeja ei vastaanotettu";
+"settingsviews_watchLogsTimeout" = "Watch-lokeja ei saatu 8 sekunnissa. Yritä uudelleen tai lähetä raportti ilman niitä.";
+"settingsviews_watchLogsFailure" = "Watch-lokeja ei voitu vastaanottaa. Yritä uudelleen tai lähetä raportti ilman niitä.";
+"settingsviews_openWatchApp" = "Avaa Watch-sovellus";
+"settingsviews_confirmWatchAppOpen" = "Avaa %@ Watchissa ja pidä se auki, kunnes lokit saapuvat.\n\nOnko se nyt auki?";
+"settingsviews_reportShareFooter" = "Jaa lokitiedostot.";
+"settingsviews_shareReport" = "Jaa raportti";
+"settingsviews_shareIssueReport" = "Jaa ongelmaraportti";
+"settingsviews_reportShareFailed" = "Lokitiedostojen valmistelu epäonnistui. Yritä uudelleen.";

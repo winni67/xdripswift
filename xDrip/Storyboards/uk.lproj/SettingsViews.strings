@@ -95,7 +95,6 @@
 
 
 /// nightscout settings, where user can enable or disable nightscout
-"settingsviews_nightscoutEnabled" = "Enable Nightscout";
 
 /// home screen settings, urgent high value
 "settingsviews_urgentHighValue" = "Urgent High Value";
@@ -116,7 +115,6 @@
 "settingsviews_useUSDexcomShareurl" = "Сервери US";
 
 /// healthkit settings, literally 'healthkit'
-"settingsviews_healthkit" = "Записувати в Apple Health";
 
 /// In Settings, Alerts section, there's an option to test the volume settings, this is text explaining the test when clicking the row - this is for ios sound volume test
 "volumeTestiOSSoundExplanation" = "An alarm sound is now being played with the same volume that will be used for an Alarm Type with 'Override Mute' = Off\n\n(Also used always for Missed Reading alarms which use the iOS volume.)\n\nPress one of the volume buttons to stop the sound, then change the volume with the volume buttons to the desired volume and test again.";
@@ -131,7 +129,7 @@
 "settingsviews_alerts_section_footer" = "Сигнали визначають, коли застосунок має повідомляти про рівні глюкози, пропущені показники та інші умови.";
 
 /// in Settings, row title to send settings
-"sendTraceFile" = "Надіслати звіт про проблему";
+"sendTraceFile" = "Надіслати поштою";
 "settingsviews_issueReportTitle" = "Звіт про проблему";
 
 /// M5 stack bluetooth  settings, pop up that asks user to enter the password
@@ -223,7 +221,7 @@
 "testUrlAndAPIKey" = "Перевірити з’єднання";
 
 /// in Settings, to enable debug level in trace file
-"debugLevel" = "Include Debug Level";
+"debugLevel" = "Використовувати рівень налагодження";
 
 /// help settings, restart needed
 
@@ -275,7 +273,6 @@
 "settingsviews_transmitterid_text_for_button" = "Transmitter ID";
 
 /// dexcom share settings, where user can select if readings should be uploaded to dexcom share yes or no
-"settingsviews_uploadReadingstoDexcomShare" = "Завантажити";
 
 /// nightscout or dexcom share settings, where user can select to edit the schedule
 "schedule" = "Schedule";
@@ -300,8 +297,6 @@
 /// about settings, section title
 "settingsviews_sectiontitleAbout" = "About %@";
 
-/// Text in pop up shown when user wants to send the trace file
-"describeProblem" = "Explain why you need to send the trace file with as much detail as possible. If you have already reported your problem in the Facebook support group '%@', then mention your facebook name in the e-mail";
 
 /// help settings, open the online help
 "settingsviews_showOnlineHelp" = "Open Online Help";
@@ -754,3 +749,48 @@
 "homeScreen.basalTop" = "Вгорі";
 "homeScreen.basalBottom" = "Внизу";
 "settingsviews_homeScreenChartDisplaySectionTitle" = "Графік глюкози";
+
+"therapy.none" = "Ні";
+
+/* Treatment label thresholds. Only the bolus threshold also affects list classification. None disables label hiding. */
+"therapy.treatmentThresholds" = "Пороги терапії";
+"therapy.smallBolusThreshold" = "Мал. бол.";
+"therapy.smallCarbThreshold" = "Мало вугл.";
+"therapy.treatmentThresholdsExplanation" = "Значення болюсів і вуглеводів нижче порогів приховані на графіку. Поріг болюса також визначає малі болюси у списку терапії. «Ні» показує всі значення.";
+
+"settingsviews_useIFCCA1C" = "HbA1c in mmols/mol";
+
+"settingsviews_statisticsEstimate" = "Оцінка глюкози";
+
+/* Treatment marker sizing only. Standard keeps the existing ranges; Small Doses uses larger minimum markers. */
+"therapy.treatmentScale" = "Шкала терапії";
+"therapy.scaleStandard" = "Типова";
+"therapy.scaleSmallDoses" = "Малі дози";
+"therapy.treatmentScaleExplanation" = "Малі дози роблять малі маркери помітнішими. Болюси: 0.1–2.0U; вуглеводи: 1–50g. Більші кількості використовують найбільший маркер.";
+
+/* Live Activity styles */
+"settingsviews_liveActivityTypeMinimal" = "Мінімальний";
+"settingsviews_liveActivityTypeNormal" = "Звичайний";
+"settingsviews_liveActivityTypeLarge" = "Великий";
+
+/* Dexcom Share upload enable section heading */
+"settingsviews_dexcomShareUploadSectionTitle" = "Завантаження в Dexcom Share";
+
+/* Speak Glucose wording and preview. */
+"speak.introduction" = "Промовляти вступ";
+"speak.preview" = "Прослухати приклад озвучення глюкози";
+
+/* Issue Report */
+"settingsviews_includeWatchLogs" = "Додати журнали Watch";
+"settingsviews_reportWatchFooter" = "Отримати журнали Direct to Watch із підключеного Watch.";
+"settingsviews_reportSendFooter" = "Підготувати лист розробникам xDrip4iOS.";
+"settingsviews_requestingWatchLogs" = "Запит...";
+"settingsviews_watchLogsNotReceived" = "Журнали Watch не отримано";
+"settingsviews_watchLogsTimeout" = "Журнали Watch не отримано протягом 8 секунд. Спробуйте ще раз або надішліть звіт без них.";
+"settingsviews_watchLogsFailure" = "Не вдалося отримати журнали Watch. Спробуйте ще раз або надішліть звіт без них.";
+"settingsviews_openWatchApp" = "Відкрийте застосунок Watch";
+"settingsviews_confirmWatchAppOpen" = "Відкрийте %@ на Watch і не закривайте застосунок до отримання журналів.\n\nВін зараз відкритий?";
+"settingsviews_reportShareFooter" = "Поділитися файлами журналів.";
+"settingsviews_shareReport" = "Поділитися звітом";
+"settingsviews_shareIssueReport" = "Поділитися звітом про проблему";
+"settingsviews_reportShareFailed" = "Не вдалося підготувати файли журналів. Спробуйте ще раз.";

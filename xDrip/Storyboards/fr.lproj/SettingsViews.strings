@@ -45,9 +45,7 @@
 "settingsviews_alert_types_section_footer" = "Les types d'alarme définissent le comportement des alarmes, notamment le son, la vibration, le rappel et l'ignorance du mode silencieux.";
 "settingsviews_alerts_section_footer" = "Les alarmes définissent quand l'app doit vous avertir pour les niveaux de glucose, les lectures manquantes et d'autres conditions.";
 "settingsviews_sectiontitlehealthkit" = "Apple Health";
-"settingsviews_healthkit" = "Écrire dans Apple Health";
 "settingsviews_sectiontitledexcomshareupload" = "Dexcom Share";
-"settingsviews_uploadReadingstoDexcomShare" = "Envoyer";
 "settingsviews_dexcomShareUploadSerialNumber" = "Numéro de série du receveur";
 "settingsviews_useUSDexcomShareurl" = "Serveurs US";
 "settingsviews_dexcomShareAccountName" = "Nom du compte";
@@ -56,7 +54,6 @@
 "settingsviews_givedexcomShareUploadSerialNumber" = "Entrer le numéro de série Dexcom Receiver";
 "settingsviews_sectiontitlenightscout" = "Nightscout";
 "settingsviews_nightscoutUploadOptionsSectionTitle" = "Options d'envoi";
-"settingsviews_nightscoutEnabled" = "Connecter à Nightscout";
 "settingsviews_nightscoutUrl" = "URL";
 /* Enable the configured time schedule for uploads or spoken glucose readings. Does not enable the underlying feature; its master switch remains separate. */
 "settingsviews_enableSchedule" = "Activer la planification";
@@ -90,9 +87,8 @@
 "infoCalendarAccessDeniedByUser" = "Vous avez refusé l'accès au calendrier.\n\nPour permettre cette fonctionnalités, modifiez les autorissations dans les réglages de votre iPhone.";
 "infoCalendarAccessRestricted" = "Vous n'avez pas donné les autorisations à %@ pour accéder à votre calendrier. Cela peut aussi être du à une restriction parentale.";
 "sectionTitleTrace" = "Trace";
-"sendTraceFile" = "Envoyer le rapport de problème";
+"sendTraceFile" = "Envoyer par e-mail";
 "settingsviews_issueReportTitle" = "Rapport de problème";
-"describeProblem" = "Décrire la raison de l'envoi du fichier de trace avec un maximum de détail. Si vous avez déjà reporté un probème via Facebook - dans le groupe'%@'-, merci de mentionner votre nom facebook dans l'email";
 "emailNotConfigured" = "Vous devez configurer un email sur votre compte IOS.";
 "emailbodyText" = "Description du problème";
 "failedToSendEmail" = "Echec d'envoi du Email";
@@ -110,7 +106,7 @@
 "settingsviews_nonfixedtransmitter" = "Calibration multipoint";
 
 /// in Settings, to enable debug level in trace file
-"debugLevel" = "Inclure le mode Debug";
+"debugLevel" = "Utiliser le niveau de débogage";
 
 /// about settings, section title
 "settingsviews_sectiontitleAbout" = "A propos %@";
@@ -615,3 +611,48 @@
 "homeScreen.basalTop" = "En haut";
 "homeScreen.basalBottom" = "En bas";
 "settingsviews_homeScreenChartDisplaySectionTitle" = "Graphique de glycémie";
+
+"therapy.none" = "Non";
+
+/* Treatment label thresholds. Only the bolus threshold also affects list classification. None disables label hiding. */
+"therapy.treatmentThresholds" = "Seuils traitements";
+"therapy.smallBolusThreshold" = "Petit bolus";
+"therapy.smallCarbThreshold" = "Peu gluc.";
+"therapy.treatmentThresholdsExplanation" = "Le graphe masque les valeurs de bolus et glucides sous les seuils. Le seuil bolus définit aussi les petits bolus dans les traitements. «Non» affiche tout.";
+
+"settingsviews_useIFCCA1C" = "HbA1c in mmols/mol";
+
+"settingsviews_statisticsEstimate" = "Estimation du glucose";
+
+/* Treatment marker sizing only. Standard keeps the existing ranges; Small Doses uses larger minimum markers. */
+"therapy.treatmentScale" = "Échelle soins";
+"therapy.scaleStandard" = "Standard";
+"therapy.scaleSmallDoses" = "Petites d.";
+"therapy.treatmentScaleExplanation" = "«Petites d.» rend les petits marqueurs plus visibles. Bolus : 0.1–2.0U ; glucides : 1–50g. Au-delà, les marqueurs ont la taille maximale.";
+
+/* Live Activity styles */
+"settingsviews_liveActivityTypeMinimal" = "Minimal";
+"settingsviews_liveActivityTypeNormal" = "Normal";
+"settingsviews_liveActivityTypeLarge" = "Grand";
+
+/* Dexcom Share upload enable section heading */
+"settingsviews_dexcomShareUploadSectionTitle" = "Envoi vers Dexcom Share";
+
+/* Speak Glucose wording and preview. */
+"speak.introduction" = "Annoncer l’introduction";
+"speak.preview" = "Tester l’annonce de glycémie";
+
+/* Issue Report */
+"settingsviews_includeWatchLogs" = "Inclure les journaux Watch";
+"settingsviews_reportWatchFooter" = "Récupérer les journaux Direct to Watch de la Watch connectée.";
+"settingsviews_reportSendFooter" = "Préparer un e-mail à envoyer aux développeurs de xDrip4iOS.";
+"settingsviews_requestingWatchLogs" = "Demande...";
+"settingsviews_watchLogsNotReceived" = "Journaux Watch non reçus";
+"settingsviews_watchLogsTimeout" = "Les journaux Watch ne sont pas arrivés sous 8 secondes. Réessayez ou envoyez le rapport sans eux.";
+"settingsviews_watchLogsFailure" = "Impossible de recevoir les journaux Watch. Réessayez ou envoyez le rapport sans eux.";
+"settingsviews_openWatchApp" = "Ouvrez l’app Watch";
+"settingsviews_confirmWatchAppOpen" = "Ouvrez %@ sur votre Watch et gardez l’app ouverte jusqu’à réception des journaux.\n\nEst-elle ouverte ?";
+"settingsviews_reportShareFooter" = "Partager les fichiers journaux.";
+"settingsviews_shareReport" = "Partager le rapport";
+"settingsviews_shareIssueReport" = "Partager un rapport de problème";
+"settingsviews_reportShareFailed" = "Impossible de préparer les fichiers journaux. Veuillez réessayer.";
